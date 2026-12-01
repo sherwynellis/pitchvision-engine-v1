@@ -1,0 +1,35 @@
+pitchvision-engine/
+│
+├── app/
+│   ├── main.py
+│   ├── config.py
+│   ├── api/
+│   │   ├── jobs.py
+│   │   ├── webhooks.py
+│   │   └── health.py
+│   │
+│   ├── pipeline/
+│   │   ├── video.py
+│   │   ├── detection.py
+│   │   ├── tracking.py
+│   │   ├── team_classification.py
+│   │   ├── pitch_calibration.py
+│   │   └── annotations.py
+│   │
+│   ├── analytics/
+│   │   ├── movement.py
+│   │   ├── speed.py
+│   │   ├── heatmaps.py
+│   │   └── events.py
+│   │
+│   ├── storage/
+│   │   └── files.py
+│   │
+│   └── tasks/
+│       └── process_match.py
+│
+├── tests/
+├── requirements.txt
+├── Dockerfile
+├── docker-compose.yml
+└── README.md
